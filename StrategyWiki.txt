@@ -1394,6 +1394,7 @@ Captain_Comic	Captain Comic	video game	https://strategywiki.org/wiki/Captain_Com
 Captain_Commando	Captain Commando	video game	https://strategywiki.org/wiki/Captain_Commando	Q7889
 Captain_Ed	Captain Ed	video game	https://strategywiki.org/wiki/Captain_Ed	Q7889
 Captain_Novolin	Captain Novolin	video game	https://strategywiki.org/wiki/Captain_Novolin	Q7889
+Captain_Quazar	Captain Quazar	video game	https://strategywiki.org/wiki/Captain_Quazar	Q7889
 Captain_Silver	Captain Silver	video game	https://strategywiki.org/wiki/Captain_Silver	Q7889
 Captain_Toad:_Treasure_Tracker	Captain Toad: Treasure Tracker	video game	https://strategywiki.org/wiki/Captain_Toad%3A_Treasure_Tracker	Q7889
 Captain_Tomaday	Captain Tomaday	video game	https://strategywiki.org/wiki/Captain_Tomaday	Q7889
@@ -2204,6 +2205,7 @@ Disney's_Beauty_and_the_Beast:_Belle's_Quest	Disney's Beauty and the Beast: Bell
 Disney's_Beauty_and_the_Beast:_Roar_of_the_Beast	Disney's Beauty and the Beast: Roar of the Beast	video game	https://strategywiki.org/wiki/Disney%27s_Beauty_and_the_Beast%3A_Roar_of_the_Beast	Q7889
 Disney's_Bonkers	Disney's Bonkers	video game	https://strategywiki.org/wiki/Disney%27s_Bonkers	Q7889
 Disney's_Dinosaur	Disney's Dinosaur	video game	https://strategywiki.org/wiki/Disney%27s_Dinosaur	Q7889
+Disney's_Extreme_Skate_Adventure	Disney's Extreme Skate Adventure	video game	https://strategywiki.org/wiki/Disney%27s_Extreme_Skate_Adventure	Q7889
 Disney's_Hades_Challenge	Disney's Hades Challenge	video game	https://strategywiki.org/wiki/Disney%27s_Hades_Challenge	Q7889
 Disney's_Kim_Possible_3:_Team_Possible	Disney's Kim Possible 3: Team Possible	video game	https://strategywiki.org/wiki/Disney%27s_Kim_Possible_3%3A_Team_Possible	Q7889
 Disney's_Lilo_&_Stitch:_Trouble_in_Paradise	Disney's Lilo & Stitch: Trouble in Paradise	video game	https://strategywiki.org/wiki/Disney%27s_Lilo_%26_Stitch%3A_Trouble_in_Paradise	Q7889
@@ -2213,6 +2215,7 @@ Disney's_Party	Disney's Party	video game	https://strategywiki.org/wiki/Disney%27
 Disney's_Party_(Game_Boy_Advance)	Disney's Party (Game Boy Advance)	video game	https://strategywiki.org/wiki/Disney%27s_Party_%28Game_Boy_Advance%29	Q7889
 Disney's_Stitch:_Experiment_626	Disney's Stitch: Experiment 626	video game	https://strategywiki.org/wiki/Disney%27s_Stitch%3A_Experiment_626	Q7889
 Disney's_Tarzan	Disney's Tarzan	video game	https://strategywiki.org/wiki/Disney%27s_Tarzan	Q7889
+Disney's_The_Lion_King:_Adventures_at_Pride_Rock	Disney's The Lion King: Adventures at Pride Rock	video game	https://strategywiki.org/wiki/Disney%27s_The_Lion_King%3A_Adventures_at_Pride_Rock	Q7889
 Disney's_The_Little_Mermaid	Disney's The Little Mermaid	video game	https://strategywiki.org/wiki/Disney%27s_The_Little_Mermaid	Q7889
 Disney's_The_Little_Mermaid_II:_Return_to_the_Sea	Disney's The Little Mermaid II: Return to the Sea	video game	https://strategywiki.org/wiki/Disney%27s_The_Little_Mermaid_II%3A_Return_to_the_Sea	Q7889
 Disney's_Toontown_Online	Disney's Toontown Online	video game	https://strategywiki.org/wiki/Disney%27s_Toontown_Online	Q7889
@@ -3256,6 +3259,7 @@ Fushigi_no_Dungeon:_Fuurai_no_Shiren_2:_Oni_Shuurai!_Shiren-jou!	Fushigi no Dung
 Fushigi_no_Dungeon:_Fuurai_no_Shiren_4:_Kami_no_Hitomi_to_Akuma_no_Heso	Fushigi no Dungeon: Fuurai no Shiren 4: Kami no Hitomi to Akuma no Heso	video game	https://strategywiki.org/wiki/Fushigi_no_Dungeon%3A_Fuurai_no_Shiren_4%3A_Kami_no_Hitomi_to_Akuma_no_Heso	Q7889
 Fushigi_no_Dungeon:_Fuurai_no_Shiren_Gaiden:_Onna_Kenshi_Asuka_Kenzan!	Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onna Kenshi Asuka Kenzan!	video game	https://strategywiki.org/wiki/Fushigi_no_Dungeon%3A_Fuurai_no_Shiren_Gaiden%3A_Onna_Kenshi_Asuka_Kenzan%21	Q7889
 Fushigi_no_Dungeon:_Fuurai_no_Shiren_GB2:_Sabaku_no_Majou	Fushigi no Dungeon: Fuurai no Shiren GB2: Sabaku no Majou	video game	https://strategywiki.org/wiki/Fushigi_no_Dungeon%3A_Fuurai_no_Shiren_GB2%3A_Sabaku_no_Majou	Q7889
+Fushigi_no_Kuni_no_Alice	Fushigi no Kuni no Alice	video game	https://strategywiki.org/wiki/Fushigi_no_Kuni_no_Alice	Q7889
 Fushigi_no_Umi_no_Nadia	Fushigi no Umi no Nadia	video game	https://strategywiki.org/wiki/Fushigi_no_Umi_no_Nadia	Q7889
 Fushigi_no_Umi_no_Nadia_(1992)	Fushigi no Umi no Nadia (1992)	video game	https://strategywiki.org/wiki/Fushigi_no_Umi_no_Nadia_%281992%29	Q7889
 Fushigi_no_Umi_no_Nadia_(Sega_Genesis)	Fushigi no Umi no Nadia (Sega Genesis)	video game	https://strategywiki.org/wiki/Fushigi_no_Umi_no_Nadia_%28Sega_Genesis%29	Q7889
@@ -3595,7 +3599,9 @@ Grand_Theft_Auto_Double_Pack	Grand Theft Auto Double Pack	video game	https://str
 Grand_Theft_Auto_III	Grand Theft Auto III	video game	https://strategywiki.org/wiki/Grand_Theft_Auto_III	Q7889
 Grand_Theft_Auto_IV	Grand Theft Auto IV	video game	https://strategywiki.org/wiki/Grand_Theft_Auto_IV	Q7889
 Grand_Theft_Auto_IV:_The_Lost_and_Damned	Grand Theft Auto IV: The Lost and Damned	video game	https://strategywiki.org/wiki/Grand_Theft_Auto_IV%3A_The_Lost_and_Damned	Q7889
+Grand_Theft_Auto_Online	Grand Theft Auto Online	video game	https://strategywiki.org/wiki/Grand_Theft_Auto_Online	Q7889
 Grand_Theft_Auto_V	Grand Theft Auto V	video game	https://strategywiki.org/wiki/Grand_Theft_Auto_V	Q7889
+Grand_Theft_Auto_VI	Grand Theft Auto VI	video game	https://strategywiki.org/wiki/Grand_Theft_Auto_VI	Q7889
 Grand_Theft_Auto:_Chinatown_Wars	Grand Theft Auto: Chinatown Wars	video game	https://strategywiki.org/wiki/Grand_Theft_Auto%3A_Chinatown_Wars	Q7889
 Grand_Theft_Auto:_Episodes_from_Liberty_City	Grand Theft Auto: Episodes from Liberty City	video game	https://strategywiki.org/wiki/Grand_Theft_Auto%3A_Episodes_from_Liberty_City	Q7889
 Grand_Theft_Auto:_Liberty_City_Stories	Grand Theft Auto: Liberty City Stories	video game	https://strategywiki.org/wiki/Grand_Theft_Auto%3A_Liberty_City_Stories	Q7889
@@ -3765,6 +3771,7 @@ Hamsterz_2	Hamsterz 2	video game	https://strategywiki.org/wiki/Hamsterz_2	Q7889
 Hamtaro:_Ham-Ham_Games	Hamtaro: Ham-Ham Games	video game	https://strategywiki.org/wiki/Hamtaro%3A_Ham-Ham_Games	Q7889
 Hamtaro:_Ham-Ham_Heartbreak	Hamtaro: Ham-Ham Heartbreak	video game	https://strategywiki.org/wiki/Hamtaro%3A_Ham-Ham_Heartbreak	Q7889
 Hamtaro:_Ham-Hams_Unite!	Hamtaro: Ham-Hams Unite!	video game	https://strategywiki.org/wiki/Hamtaro%3A_Ham-Hams_Unite%21	Q7889
+Hamtaro:_Rainbow_Rescue	Hamtaro: Rainbow Rescue	video game	https://strategywiki.org/wiki/Hamtaro%3A_Rainbow_Rescue	Q7889
 Hana_no_Star_Kaidou	Hana no Star Kaidou	video game	https://strategywiki.org/wiki/Hana_no_Star_Kaidou	Q7889
 Hang-On	Hang-On	video game	https://strategywiki.org/wiki/Hang-On	Q7889
 Hang-On_GP	Hang-On GP	video game	https://strategywiki.org/wiki/Hang-On_GP	Q7889
@@ -5118,6 +5125,8 @@ Mario's_Time_Machine_(NES)	Mario's Time Machine (NES)	video game	https://strateg
 Mariposa	Mariposa	video game	https://strategywiki.org/wiki/Mariposa	Q7889
 Mark_of_the_Ninja	Mark of the Ninja	video game	https://strategywiki.org/wiki/Mark_of_the_Ninja	Q7889
 Markham	Markham	video game	https://strategywiki.org/wiki/Markham	Q7889
+Marmalade_Boy	Marmalade Boy	video game	https://strategywiki.org/wiki/Marmalade_Boy	Q7889
+Marmalade_Boy_(SNES)	Marmalade Boy (SNES)	video game	https://strategywiki.org/wiki/Marmalade_Boy_%28SNES%29	Q7889
 Mars_Matrix	Mars Matrix	video game	https://strategywiki.org/wiki/Mars_Matrix	Q7889
 Marsupilami	Marsupilami	video game	https://strategywiki.org/wiki/Marsupilami	Q7889
 Martial_Champion	Martial Champion	video game	https://strategywiki.org/wiki/Martial_Champion	Q7889
@@ -6787,6 +6796,7 @@ Professional_Mahjong_Gokuu	Professional Mahjong Gokuu	video game	https://strateg
 Professor_Layton_and_the_Curious_Village	Professor Layton and the Curious Village	video game	https://strategywiki.org/wiki/Professor_Layton_and_the_Curious_Village	Q7889
 Professor_Layton_and_the_Diabolical_Box	Professor Layton and the Diabolical Box	video game	https://strategywiki.org/wiki/Professor_Layton_and_the_Diabolical_Box	Q7889
 Professor_Layton_and_the_Last_Specter	Professor Layton and the Last Specter	video game	https://strategywiki.org/wiki/Professor_Layton_and_the_Last_Specter	Q7889
+Professor_Layton_and_the_New_World_of_Steam	Professor Layton and the New World of Steam	video game	https://strategywiki.org/wiki/Professor_Layton_and_the_New_World_of_Steam	Q7889
 Professor_Layton_and_the_Unwound_Future	Professor Layton and the Unwound Future	video game	https://strategywiki.org/wiki/Professor_Layton_and_the_Unwound_Future	Q7889
 Professor_Layton_vs._Phoenix_Wright:_Ace_Attorney	Professor Layton vs. Phoenix Wright: Ace Attorney	video game	https://strategywiki.org/wiki/Professor_Layton_vs._Phoenix_Wright%3A_Ace_Attorney	Q7889
 Professor_Pac-Man	Professor Pac-Man	video game	https://strategywiki.org/wiki/Professor_Pac-Man	Q7889
@@ -9034,7 +9044,8 @@ TERA	TERA	video game	https://strategywiki.org/wiki/TERA	Q7889
 Tera:_la_cité_des_crânes	Tera: la cité des crânes	video game	https://strategywiki.org/wiki/Tera%3A_la_cit%C3%A9_des_cr%C3%A2nes	Q7889
 Terao_no_Dosukoi_Oozumou	Terao no Dosukoi Oozumou	video game	https://strategywiki.org/wiki/Terao_no_Dosukoi_Oozumou	Q7889
 Terminator_2:_Judgment_Day	Terminator 2: Judgment Day	video game	https://strategywiki.org/wiki/Terminator_2%3A_Judgment_Day	Q7889
-Terminator_2:_Judgment_Day_(SNES/Genesis)	Terminator 2: Judgment Day (SNES/Genesis)	video game	https://strategywiki.org/wiki/Terminator_2%3A_Judgment_Day_%28SNES/Genesis%29	Q7889
+Terminator_2:_Judgment_Day_(DOS)	Terminator 2: Judgment Day (DOS)	video game	https://strategywiki.org/wiki/Terminator_2%3A_Judgment_Day_%28DOS%29	Q7889
+Terminator_2:_Judgment_Day_(Sega_Genesis)	Terminator 2: Judgment Day (Sega Genesis)	video game	https://strategywiki.org/wiki/Terminator_2%3A_Judgment_Day_%28Sega_Genesis%29	Q7889
 Terminator_2D:_No_Fate	Terminator 2D: No Fate	video game	https://strategywiki.org/wiki/Terminator_2D%3A_No_Fate	Q7889
 Terminator_Genisys:_Future_War	Terminator Genisys: Future War	video game	https://strategywiki.org/wiki/Terminator_Genisys%3A_Future_War	Q7889
 Terminator:_Resistance	Terminator: Resistance	video game	https://strategywiki.org/wiki/Terminator%3A_Resistance	Q7889
@@ -9980,6 +9991,7 @@ Twinkle_Star_Sprites:_La_Petite_Princesse	Twinkle Star Sprites: La Petite Prince
 Twisted_Metal	Twisted Metal	video game	https://strategywiki.org/wiki/Twisted_Metal	Q7889
 Twisted_Metal_2	Twisted Metal 2	video game	https://strategywiki.org/wiki/Twisted_Metal_2	Q7889
 Twisted_Metal:_Head-On	Twisted Metal: Head-On	video game	https://strategywiki.org/wiki/Twisted_Metal%3A_Head-On	Q7889
+Twisted:_The_Game_Show	Twisted: The Game Show	video game	https://strategywiki.org/wiki/Twisted%3A_The_Game_Show	Q7889
 Two_Point_Hospital	Two Point Hospital	video game	https://strategywiki.org/wiki/Two_Point_Hospital	Q7889
 Two_Tigers	Two Tigers	video game	https://strategywiki.org/wiki/Two_Tigers	Q7889
 Two_Worlds	Two Worlds	video game	https://strategywiki.org/wiki/Two_Worlds	Q7889
